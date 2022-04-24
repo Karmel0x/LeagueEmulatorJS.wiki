@@ -14,13 +14,13 @@
 var skillshot = Skillshot.create(/*Unit*/ owner, /*Vector2*/ TargetPosition, options = {
     speed: 2000, range: 25000, radius: 160
 });
-skillshot.missile.firefire(skillshot.target);
+skillshot.fire();
 ```
 
 - Targetedshot
 ```
 var targetedshot = Targetedshot.create(/*Unit*/ owner, /*Unit*/ target, options /*= {speed: 2000}*/);
-targetedshot.missile.fire();
+targetedshot.fire();
 ```
 
 - Basicattack
