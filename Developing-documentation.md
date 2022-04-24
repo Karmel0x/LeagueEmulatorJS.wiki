@@ -14,16 +14,18 @@
 var skillshot = Skillshot.create(/*Unit*/ owner, /*Vector2*/ TargetPosition, options = {
     speed: 2000, range: 25000, radius: 160
 });
-skillshot.fire();
+// make additional stuff here
+skillshot.doFire();
 ```
 
 - Targetedshot
 ```
 var targetedshot = Targetedshot.create(/*Unit*/ owner, /*Unit*/ target, options /*= {speed: 2000}*/);
-targetedshot.fire();
+// make additional stuff here
+targetedshot.doFire();
 ```
 
 - Basicattack
 ```
-Basicattack.fire(this.parent, target, {speed: 2000});
+Basicattack.process(this.parent, target, {speed: 2000});
 ```
