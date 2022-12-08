@@ -19,7 +19,7 @@
 	- [Game/DataMethods](../tree/master/Game/DataMethods) - here we have abstract classes which must be used in `Game/LeagueData`
 	- [Game/LeagueData](../tree/master/Game/LeagueData) - here we have specific game things (league)
 		- [Characters](../tree/master/Game/LeagueData/Characters) - specific characters stuff (spells, passive, attacks, walking, etc.)
-		- [Items](../tree/master/Game/LeagueData/Items) - specific items stuff (active, passive, strength, etc.)
+		- [Items](../tree/master/Game/LeagueData/Items) - specific items stuff (actives, passives, stats, etc.)
 		- [Summoners](../tree/master/Game/LeagueData/Summoners) - summoner spells stuff (flash, heal, etc.)
 	- [Game/Initializers](../tree/master/Game/Initializers)
 		- [Game/Initializers/Game](../tree/master/Game/Initializers/Game.js) - starting game stuff
