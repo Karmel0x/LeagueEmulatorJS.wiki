@@ -18,9 +18,9 @@
 		- [Spawn](../tree/master/Game/Components/Spawn.js) used to handle ~~minion~~ spawn times
 	- [Game/DataMethods](../tree/master/Game/DataMethods) - here we have abstract classes which must be used in `Game/LeagueData`
 	- [Game/LeagueData](../tree/master/Game/LeagueData) - here we have specific game things (league)
-		- [Characters](../tree/master/Game/LeagueData/Characters) c
-		- [Items](../tree/master/Game/LeagueData/Items)
-		- [Summoners](../tree/master/Game/LeagueData/Summoners)
+		- [Characters](../tree/master/Game/LeagueData/Characters) - specific characters stuff (spells, passive, attacks, walking, etc.)
+		- [Items](../tree/master/Game/LeagueData/Items) - specific items stuff (active, passive, strength, etc.)
+		- [Summoners](../tree/master/Game/LeagueData/Summoners) - summoner spells stuff (flash, heal, etc.)
 	- [Game/Initializers](../tree/master/Game/Initializers)
 		- [Game/Initializers/Game](../tree/master/Game/Initializers/Game.js) - starting game stuff
 		- [Game/Initializers/Team](../tree/master/Game/Initializers/Team.js) - creating teams stuff
